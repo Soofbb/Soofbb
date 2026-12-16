@@ -1,6 +1,10 @@
 
 # <p align="center">💫 About Me:</p>
 
+<p align="center">
+  <img src="./assets/anime.gif" width="200" alt="Animated banner"/>
+</p>
+
 *<p align="center">Hi, I'm Sofía 👋<br>I work in technical support, and I also write code 🖥️. I like figuring out why something broke and fixing it, whether it's a ticket, a database or an API.<br><br>Outside of work, I've been playing video games 🎮 since I was 8, from retro arcade games to League of Legends (since 2012) and osu! (since 2014). I'm also a lifelong anime fan 🌸😸</p>*
 
 
